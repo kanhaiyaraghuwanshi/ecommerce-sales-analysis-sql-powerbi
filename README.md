@@ -30,3 +30,7 @@ The relational model contains four related tables:
 - Aggregations, `GROUP BY`, `HAVING`, and `COALESCE`
 - Common Table Expressions (CTEs), correlated subqueries, and `CASE` statements
 - Window functions: `SUM() OVER`, `RANK() OVER (PARTITION BY ...)`, and `LAG()`
+
+## Dashboard Preview
+
+![E-commerce Sales Dashboard](images/dashboard_preview.png)
